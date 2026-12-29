@@ -29,4 +29,15 @@ it took about 30 minutes of wiring. i did two layers and 18mm x 25 mm.
 
 # What i will do next:
 
-Finish an zine and logo
+Finish an logo
+
+# Developer log three:
+
+# What i did:
+i finished the logo! i really like it. i tried to make it retro 90s tech looking.
+<img width="2000" height="2000" alt="orion mod logo" src="https://github.com/user-attachments/assets/481fee01-9ad6-43ca-8a0d-86a9a9bbadf5" />
+i used canva to make it. it took 15 minutes!
+
+# Note:
+
+This will be the last devlog, theres a short amount of devlogs because it took 2 hours and 15 minutes to make.
