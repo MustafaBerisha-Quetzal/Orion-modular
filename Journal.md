@@ -15,3 +15,18 @@ im calling the addon X1! it has an STM32F411RCT6!
 
 Finish the add on
 
+# Developer log two:
+
+# What i did:
+i finished the mcu x1 addon!
+<img width="350" height="284" alt="image" src="https://github.com/user-attachments/assets/eaa3c036-cc99-4673-8189-060e6f1c41ed" />
+
+it took about 30 minutes of wiring. i did two layers and 18mm x 25 mm.
+<img width="169" height="152" alt="image" src="https://github.com/user-attachments/assets/cf7b5f76-71de-4283-b614-87e1ff65f1d3" />
+<img width="321" height="223" alt="image" src="https://github.com/user-attachments/assets/f483a670-1a7d-48f8-9c2e-507c57331b19" />
+"ORI" Stands for orion, "26" stands for 26 the year i made it, "X1" stands for the model name, "01" stands for revison 01.
+
+
+# What i will do next:
+
+Finish an zine and logo
