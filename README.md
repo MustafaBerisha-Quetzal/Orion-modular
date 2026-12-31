@@ -20,7 +20,7 @@ In an future date il make X2 and you will be able to swap for whatever you want!
 5. solder parts to pcb
 6. via usb c put firmware over with the X1 attached.
 7. done
-<img width="428" height="290" alt="image" src="https://github.com/user-attachments/assets/5c29700e-75e5-4b3d-9d49-593861e1011d" />
+
 
 # Firmware notice:
 
