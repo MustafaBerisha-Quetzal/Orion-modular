@@ -29,3 +29,8 @@ firmware made by AI, but everything else is made by me!
 # How Schematics looks
 <img width="449" height="264" alt="image" src="https://github.com/user-attachments/assets/9cdb4a36-1131-4de9-8b98-067f1698a5b3" />
 <img width="397" height="350" alt="image" src="https://github.com/user-attachments/assets/c26dc1dd-8d66-4b6e-a9de-56ae88c8b033" />
+
+
+# How pcb looks
+
+<img width="421" height="199" alt="image" src="https://github.com/user-attachments/assets/af9dacc7-8077-4113-9cf8-38af3e20195a" />
