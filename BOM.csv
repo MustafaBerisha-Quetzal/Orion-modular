@@ -1,16 +1,16 @@
-﻿Board,Designator,Item,Quantity,Price USD,Link
-Main,C1 C2,10uF cap 0805,2,0.0882,https://www.lcsc.com/product-detail/C15850.html
-Main,H1 H2,Female header 1x5,2,0.0794,https://www.lcsc.com/product-detail/C50950.html
-Main,J1,Female header 1x10,1,0.0570,https://www.lcsc.com/product-detail/C35445.html
-Main,R1,300 ohm resistor 0805,1,0.0744,https://tz.chipsmall.com/Products/HPCR0805F300RK9_Resistor-Today_20488315.html
-Main,R2 R3,5.1k resistor 0805,2,0.0032,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_Tyohm-RMC08055-1K1-N_C269748.html
-Main,RESET,Omron B3F-6000 button,1,0.4700,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3F-6000/32945
-Main,U1,AMS1117-3.3 regulator,1,0.0192,https://www.lcsc.com/product-detail/C2992570.html
-Main,U2,Yellow LED 0805,1,0.3700,https://jlcpcb.com/partdetail/Kingbright-KPT_2012LVSECK_J3PRV/C22452327
-Main,U3,USB-C 16 pin,1,0.0591,https://www.lcsc.com/product-detail/C393939.html
-MCU addon,C1 C2,15pF cap 0805,2,0.0139,https://www.lcsc.com/product-detail/C515154.html
-MCU addon,C3-C9,100nF cap 0805,7,0.0258,https://www.lcsc.com/product-detail/C19312864.html
-MCU addon,H1 H2,Male header 1x5,2,0.0172,https://www.lcsc.com/product-detail/C5156614.html
-MCU addon,U1,STM32F411RCT6,1,5.4130,https://www.lcsc.com/product-detail/C222222.html
-MCU addon,X1,25MHz crystal,1,0.0955,https://www.lcsc.com/product-detail/C9006.html
-Main,0, pcb+shipping, 1, 28.10, jlcpcb
+Board,Designator,Item,Quantity,Price USD,Total USD,Link
+Main,C1 C2,10uF cap 0805,2,0.0882,0.1764,https://www.lcsc.com/product-detail/C15850.html
+Main,H1 H2,Female header 1x5,2,0.0794,0.1588,https://www.lcsc.com/product-detail/C50950.html
+Main,J1,Female header 1x10,1,0.0570,0.0570,https://www.lcsc.com/product-detail/C35445.html
+Main,R1,300 ohm resistor 0805,1,0.0744,0.0744,https://tz.chipsmall.com/Products/HPCR0805F300RK9_Resistor-Today_20488315.html
+Main,R2 R3,5.1k resistor 0805,2,0.0032,0.0064,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_Tyohm-RMC08055-1K1-N_C269748.html
+Main,RESET,Omron B3F-6000 button,1,0.4700,0.4700,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3F-6000/32945
+Main,U1,AMS1117-3.3 regulator,1,0.0192,0.0192,https://www.lcsc.com/product-detail/C2992570.html
+Main,U2,Yellow LED 0805,1,0.3700,0.3700,https://jlcpcb.com/partdetail/Kingbright-KPT_2012LVSECK_J3PRV/C22452327
+Main,U3,USB-C 16 pin,1,0.0591,0.0591,https://www.lcsc.com/product-detail/C393939.html
+MCU addon,C1 C2,15pF cap 0805,2,0.0139,0.0278,https://www.lcsc.com/product-detail/C515154.html
+MCU addon,C3-C9,100nF cap 0805,7,0.0258,0.1806,https://www.lcsc.com/product-detail/C19312864.html
+MCU addon,H1 H2,Male header 1x5,2,0.0172,0.0344,https://www.lcsc.com/product-detail/C5156614.html
+MCU addon,U1,STM32F411RCT6,1,5.4130,5.4130,https://www.lcsc.com/product-detail/C222222.html
+MCU addon,X1,25MHz crystal,1,0.0955,0.0955,https://www.lcsc.com/product-detail/C9006.html
+Main,0,pcb+shipping,1,28.1000,28.1000,jlcpcb
